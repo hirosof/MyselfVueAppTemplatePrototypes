@@ -10,5 +10,9 @@
     {
       "path": "./tsconfig.vitest.json"
     }
-  ]
+  ],
+  "compilerOptions": {
+    "strict": true,              // Required for Type Inference
+    "target": "ES2018"          // Minimum ES Target
+  }
 }
