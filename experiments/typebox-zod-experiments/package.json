@@ -18,6 +18,7 @@
   },
   "dependencies": {
     "pinia": "^4.1.0",
+    "stringify-object": "^7.0.0",
     "typebox": "^1.4.9",
     "vue": "^3.5.47",
     "vue-router": "^5.6.1",
